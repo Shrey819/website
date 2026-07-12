@@ -1,0 +1,12 @@
+﻿import type { JSX } from "react";
+
+const Register = (): JSX.Element => {
+  return (
+    <main>
+      <h1>Register</h1>
+    </main>
+  );
+};
+
+export default Register;
+
